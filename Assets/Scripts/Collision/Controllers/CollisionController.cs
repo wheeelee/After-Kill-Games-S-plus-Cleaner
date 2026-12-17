@@ -1,8 +1,11 @@
+using System;
 using UnityEngine;
 
 [RequireComponent(typeof(CollisionView))]
 public class CollisionController : MonoBehaviour
 {
+    public event Action Cleaned;
+
     private CollisionModel _model;
     private CollisionView _view;
 
@@ -27,7 +30,10 @@ public class CollisionController : MonoBehaviour
         if (!other.CompareTag("BloodMark"))
             return;
 
-        if (_model.TryDestroy())
-            _view.RemoveFromScene();
+        if (!_model.TryDestroy())
+            return;
+
+        _view.RemoveFromScene();
+        Cleaned?.Invoke();
     }
 }
