@@ -17567,6 +17567,7 @@ GameObject:
   m_Component:
   - component: {fileID: 392715000000000002}
   - component: {fileID: 392715000000000003}
+  - component: {fileID: 392715000000000004}
   m_Layer: 0
   m_Name: Cleanup Progress
   m_TagString: Untagged
@@ -17603,6 +17604,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CleanupProgress
   totalCount: 0
   cleanedCount: 0
+--- !u!114 &392715000000000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 392715000000000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98d26036d11e4b869809e8cd43f7db6c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::CleanupChecklist
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

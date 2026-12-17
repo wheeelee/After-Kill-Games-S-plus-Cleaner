@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -11,6 +12,7 @@ public sealed class CleanupProgress : MonoBehaviour
 
     public int TotalCount => totalCount;
     public int CleanedCount => cleanedCount;
+    public event Action Changed;
 
     private void Awake()
     {
@@ -42,5 +44,6 @@ public sealed class CleanupProgress : MonoBehaviour
     private void CountCleanedItem()
     {
         cleanedCount++;
+        Changed?.Invoke();
     }
 }
